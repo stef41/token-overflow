@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "token-overflow"
+version = "0.1.0"
+description = "Prevent LLM context window overflow with token counting, smart truncation, and budget management"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [{name = "Zach", email = "zacharie@astera.org"}]
+keywords = ["llm", "tokens", "context-window", "overflow", "truncation", "openai", "tiktoken"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Libraries",
+]
+
+[project.urls]
+Homepage = "https://github.com/zachbg/token-overflow"
